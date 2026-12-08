@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Chatbot</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="chat-shell">
+      <header class="chat-header">
+        <div>
+          <h1>AI Chatbot</h1>
+          <p class="status"><span></span> Ready</p>
+        </div>
+        <div class="header-actions">
+          <button id="theme-toggle" type="button" aria-label="Toggle theme">Theme</button>
+          <button id="reset-button" type="button">New chat</button>
+        </div>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">AI</div>
+          <div class="bubble">Hello! How can I help you today?</div>
+        </article>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <textarea id="message-input" rows="1" maxlength="20000" placeholder="Message AI..." required></textarea>
+        <button id="send-button" type="submit" aria-label="Send message">Send</button>
+      </form>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
